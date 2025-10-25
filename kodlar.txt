@@ -1,0 +1,17 @@
+insert into [dbo].[musteriler] ([musteri_id],[musteri_adsoyad],[musteri_tel],[borc_id]) values (1,'AliDursun',111111111,123)
+insert into [dbo].[musteriler] ([musteri_id],[musteri_adsoyad],[musteri_tel],[borc_id]) values (2,'AyseDursun',22222222,2)
+insert into [dbo].[musteriler] ([musteri_id],[musteri_adsoyad],[musteri_tel],[borc_id]) values (3,'AhmetDemir',333333333,3)
+insert into [dbo].[musteriler] ([musteri_id],[musteri_adsoyad],[musteri_tel],[borc_id]) values (4,'KeremKara',44444444,4)
+insert into [dbo].[musteriler] ([musteri_id],[musteri_adsoyad],[musteri_tel],[borc_id]) values (5,'KenanSaglam',555555555,5)
+
+insert into [dbo].[alislar] ([alis_id],[aldigi_fiyat],[aldigi_miktar]) values (1,30,100)
+insert into [dbo].[alislar] ([alis_id],[aldigi_fiyat],[aldigi_miktar]) values (2,50,200)
+
+
+select * from [dbo].[musteriler] 
+
+
+update musteriler set musteri_adsoyad = 'Fatma' where musteri_id = 2
+
+
+delete from musteriler where musteri_adsoyad='KeremKara'
